@@ -7,6 +7,7 @@ author: Chad Lee
 # Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, kiro, opencode, windsurf
 targets:
   - claude
+  - codex
 dependencies:
   apm: []
   mcp: []
@@ -14,10 +15,4 @@ includes: auto
 scripts: {}
 devDependencies:
   apm:
-    - git: chadly/skillz
-      ref: v2.4.0
-      skills:
-        - git-commit
-        - screenshots
-    - microsoft/apm/packages/apm-guide#v0.30.0
-    - dietrichgebert/ponytail#v4.10.0
+    - microsoft/apm/packages/apm-guide#v1.0.2

@@ -8,7 +8,3 @@ Starter [APM](https://github.com/microsoft/apm) project — a baseline set of ag
 apm install
 apm compile
 ```
-
-This generates `.claude/` and `.mcp.json` (both gitignored) from `apm.yml`.
-
-Requires `FIRECRAWL_API_KEY` in the environment for the Firecrawl MCP server.
